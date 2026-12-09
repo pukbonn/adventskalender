@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.742a057e.css",
-    "main.js": "/static/js/main.caeb4219.js",
+    "main.js": "/static/js/main.6882a364.js",
     "static/media/IMG_0753_auto_x2_colored_toned.jpg": "/static/media/IMG_0753_auto_x2_colored_toned.0786682a96f7908e7316.jpg",
     "static/media/WhatsApp Video 2020-12-24 at 10.55.59.mp4": "/static/media/WhatsApp Video 2020-12-24 at 10.55.59.4f333fb784412e470442.mp4",
     "static/media/20231206-3.jpg": "/static/media/20231206-3.d962d6ffabdade925448.jpg",
@@ -311,6 +311,7 @@
     "static/media/IMG_5340.jpeg": "/static/media/IMG_5340.570b103cdc7c3d6f2b18.jpeg",
     "static/media/IMG_4052.JPG": "/static/media/IMG_4052.6a24980f57aaa0b0a481.JPG",
     "static/media/20241221-3.jpg": "/static/media/20241221-3.ba6213d11f1ffd6b1999.jpg",
+    "static/media/20261202_02.jpg": "/static/media/20261202_02.f49609a16180e72adb1d.jpg",
     "static/media/20241223-6.jpg": "/static/media/20241223-6.76babdbf3498546c2cc5.jpg",
     "static/media/20241212-2.jpg": "/static/media/20241212-2.e93bed08dc1696da6e1d.jpg",
     "static/media/20241205-1.jpg": "/static/media/20241205-1.451b6ad808dcdb235b99.jpg",
@@ -333,6 +334,7 @@
     "static/media/IMG_7746.jpeg": "/static/media/IMG_7746.ad9a2b7909fb41085e71.jpeg",
     "static/media/20251203_185436.jpeg": "/static/media/20251203_185436.81f2a515e5fa469dadd2.jpeg",
     "static/media/IMG_5250.jpeg": "/static/media/IMG_5250.be4b8668321798095260.jpeg",
+    "static/media/20261202_01.jpg": "/static/media/20261202_01.8116216d3f0895eca4e4.jpg",
     "static/media/20261203_04.jpg": "/static/media/20261203_04.7bc7d53d7234d9218372.jpg",
     "static/media/20231212-3.jpg": "/static/media/20231212-3.0c82f8bf9d40a358286b.jpg",
     "static/media/IMG_5337.jpeg": "/static/media/IMG_5337.ce41e8ff7c41db3f58a9.jpeg",
@@ -375,10 +377,10 @@
     "static/media/21dezember2020.docx": "/static/media/21dezember2020.d8cf653561d31147127e.docx",
     "index.html": "/index.html",
     "main.742a057e.css.map": "/static/css/main.742a057e.css.map",
-    "main.caeb4219.js.map": "/static/js/main.caeb4219.js.map"
+    "main.6882a364.js.map": "/static/js/main.6882a364.js.map"
   },
   "entrypoints": [
     "static/css/main.742a057e.css",
-    "static/js/main.caeb4219.js"
+    "static/js/main.6882a364.js"
   ]
 }
