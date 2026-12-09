@@ -1473,6 +1473,10 @@ days:
     address: Kita St. Maria Magdalena, Wiesenweg 6
     lat: 50.72680
     lng: 7.07687
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261202_01.jpg
+      - 20261202_02.jpg
   - date: 2026-12-03
     address: Bonner Logsweg 44, Lessenich
     lat: 50.72411
@@ -1486,7 +1490,7 @@ days:
       - 20261203_05.jpg
   - date: 2026-12-04
     not_assigned: true
-    note: Noch frei!
+    note: Barbaratag
   - date: 2026-12-05
     address: Lipschitzstraße 43, Endenich
     lat: 50.73230
