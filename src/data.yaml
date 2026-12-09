@@ -1474,6 +1474,13 @@ days:
     address: Bonner Logsweg 44, Lessenich
     lat: 50.72411
     lng: 7.04916
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261203_01.jpg
+      - 20261203_02.jpg
+      - 20261203_03.jpg
+      - 20261203_04.jpg
+      - 20261203_05.jpg
   - date: 2026-12-04
     not_assigned: true
     note: Noch frei!
