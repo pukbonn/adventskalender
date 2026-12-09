@@ -1509,6 +1509,7 @@ days:
     thumbnail: _thumb.jpg
     photos:
       - 20261207_01.jpg
+    note: Die Geschichte von der Apfelsine nach Charles Dickens
   - date: 2026-12-08
     address: "Max-Cohen Straße 19-23 (Wendehammer), Endenich"
     lat: 50.72201
