@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.742a057e.css",
-    "main.js": "/static/js/main.89cb4381.js",
+    "main.js": "/static/js/main.d01ee1b6.js",
     "static/media/IMG_0753_auto_x2_colored_toned.jpg": "/static/media/IMG_0753_auto_x2_colored_toned.0786682a96f7908e7316.jpg",
     "static/media/WhatsApp Video 2020-12-24 at 10.55.59.mp4": "/static/media/WhatsApp Video 2020-12-24 at 10.55.59.4f333fb784412e470442.mp4",
     "static/media/20231206-3.jpg": "/static/media/20231206-3.d962d6ffabdade925448.jpg",
@@ -318,6 +318,7 @@
     "static/media/IMG_7764.jpeg": "/static/media/IMG_7764.75096c28b34d305ddee4.jpeg",
     "static/media/IMG_5251_color_graded.jpeg": "/static/media/IMG_5251_color_graded.20902961c053181788ff.jpeg",
     "static/media/20231214-2.jpg": "/static/media/20231214-2.350afd41418ad9d9a5f2.jpg",
+    "static/media/20261201_01.jpg": "/static/media/20261201_01.0392889f16978f4216ea.jpg",
     "static/media/IMG_7749.jpeg": "/static/media/IMG_7749.eeabfbbcfbc146cdbb6a.jpeg",
     "static/media/Image-1 3.jpeg": "/static/media/Image-1 3.00d36d018f13da8a8c78.jpeg",
     "static/media/IMG_0037.jpeg": "/static/media/IMG_0037.3364b76572bacb8462a3.jpeg",
@@ -374,10 +375,10 @@
     "static/media/21dezember2020.docx": "/static/media/21dezember2020.d8cf653561d31147127e.docx",
     "index.html": "/index.html",
     "main.742a057e.css.map": "/static/css/main.742a057e.css.map",
-    "main.89cb4381.js.map": "/static/js/main.89cb4381.js.map"
+    "main.d01ee1b6.js.map": "/static/js/main.d01ee1b6.js.map"
   },
   "entrypoints": [
     "static/css/main.742a057e.css",
-    "static/js/main.89cb4381.js"
+    "static/js/main.d01ee1b6.js"
   ]
 }
