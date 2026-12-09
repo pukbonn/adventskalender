@@ -1506,6 +1506,9 @@ days:
     address: Wiesenweg 25
     lat: 50.7271218
     lng: 7.0772596
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261207_01.jpg
   - date: 2026-12-08
     address: "Max-Cohen Straße 19-23 (Wendehammer), Endenich"
     lat: 50.72201
