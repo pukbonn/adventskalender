@@ -1495,6 +1495,9 @@ days:
     address: Lipschitzstraße 43, Endenich
     lat: 50.73230
     lng: 7.06496
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261205_01.jpg
   - date: 2026-12-06
     address: Flodelingsweg 42, Endenich
     lat: 50.72220
