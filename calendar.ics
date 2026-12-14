@@ -29,9 +29,9 @@ X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:9a6ef341-78b3-4f1e-b401-65c4d5b452f2
+UID:2c71bca4-fb48-4be1-9e3d-8877fe4c10fe
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201125T180000
 DTEND;TZID=Europe/Berlin:20201125T183000
 SUMMARY:Lebendiger Adventskalender
@@ -44,9 +44,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-11-25
 END:VEVENT
 BEGIN:VEVENT
-UID:7d4794ea-0e5e-4c05-a044-e71662a6fa0a
+UID:93c39a40-c248-48fd-8eaf-07fbd3723efa
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201129T180000
 DTEND;TZID=Europe/Berlin:20201129T183000
 SUMMARY:Lebendiger Adventskalender
@@ -59,9 +59,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-11-29
 END:VEVENT
 BEGIN:VEVENT
-UID:f3409b6a-8c38-491d-95bb-2c221ade56f4
+UID:e189b214-ddda-4896-ba69-ca71d3ae8a96
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201201T180000
 DTEND;TZID=Europe/Berlin:20201201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -78,9 +78,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:a06871be-73df-4824-b3b8-d4ee99a1f44a
+UID:1c2e7da7-67f2-4364-96c0-0b133c50ceca
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201202T180000
 DTEND;TZID=Europe/Berlin:20201202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -97,9 +97,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:6b7acdea-0b7b-48f5-9103-f54cc90f6255
+UID:c5fbbb55-5664-4c88-a19c-e14a172eb0a4
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201203T180000
 DTEND;TZID=Europe/Berlin:20201203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -116,9 +116,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:0987bfec-43e2-42ea-bf0b-81985b184fef
+UID:5087a288-39fb-4052-ac48-fcfeb1f8c867
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201204T180000
 DTEND;TZID=Europe/Berlin:20201204T183000
 SUMMARY:Lebendiger Adventskalender
@@ -135,9 +135,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:b9734901-2926-46f1-b419-957bb8f14924
+UID:548b60b7-666a-4087-826a-7c499a0406b4
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201205T180000
 DTEND;TZID=Europe/Berlin:20201205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -154,9 +154,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:f80bec23-62d9-4963-91c1-3253b04124c9
+UID:f5a71a16-6217-4355-b079-fae121f40839
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201206T180000
 DTEND;TZID=Europe/Berlin:20201206T183000
 SUMMARY:Lebendiger Adventskalender
@@ -173,9 +173,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:b096da56-e8af-498e-9f80-da81c25f91c2
+UID:2426ba50-24e3-433b-a50d-54cc115d5586
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201207T180000
 DTEND;TZID=Europe/Berlin:20201207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -192,9 +192,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:81aa2252-dea0-45b2-9c99-c96f421be5db
+UID:259dacb5-5a0d-4c8f-8451-104ed975bdcf
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201208T180000
 DTEND;TZID=Europe/Berlin:20201208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -211,9 +211,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:94dc83ee-e0ee-4b43-97e6-2595a3ed3db5
+UID:b9f8e56e-7ecc-466e-b528-5c49c1f0f5ca
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201209T180000
 DTEND;TZID=Europe/Berlin:20201209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -230,9 +230,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:94f41eab-cda0-4c84-ad26-b7d86f181c89
+UID:4612dfdf-e49a-4d89-9bd7-7aad659172a9
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201210T180000
 DTEND;TZID=Europe/Berlin:20201210T183000
 SUMMARY:Lebendiger Adventskalender
@@ -249,9 +249,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:a7e052d7-b15e-422b-8a2f-ab2870973dcf
+UID:c91ead4d-9142-461e-b27a-c3debcc91d10
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201211T180000
 DTEND;TZID=Europe/Berlin:20201211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -268,9 +268,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:fc886769-135c-4aaf-8fc2-5f9e10cd724b
+UID:206eaba5-7954-422f-a3bd-bfda48314193
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201212T180000
 DTEND;TZID=Europe/Berlin:20201212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -287,9 +287,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:ff2b36c2-e85f-42ce-8a66-cc2d589ae04d
+UID:23f4f7f6-e958-4aa2-bd78-148c5494ce89
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201213T180000
 DTEND;TZID=Europe/Berlin:20201213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -306,9 +306,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:1c8ea968-ae9a-4067-900b-436358db2f95
+UID:e787f868-63c8-49bc-85d4-d4a1998d1c09
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201214T180000
 DTEND;TZID=Europe/Berlin:20201214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -325,9 +325,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:9c6f2b95-233e-4997-92a8-3c7292818eb8
+UID:516d0146-f9b7-4427-bd97-c53f5093fc1b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201215T180000
 DTEND;TZID=Europe/Berlin:20201215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -344,9 +344,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:3b434c39-7a14-44d4-b184-8f0a2bf242c1
+UID:f030e7d6-d0f9-4307-b6bd-bf6c5715cff4
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201216T180000
 DTEND;TZID=Europe/Berlin:20201216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -363,9 +363,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:873ab5f6-1946-4a28-9427-fe0bd8a88737
+UID:37e8e4c6-a514-433b-a6c1-375f18ce980b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201217T180000
 DTEND;TZID=Europe/Berlin:20201217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -382,9 +382,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:9ea69bda-3ea0-40b4-9a5c-a3c3c24df48d
+UID:8fe8eae7-b1f3-418a-a057-f75a74ee25d6
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201218T180000
 DTEND;TZID=Europe/Berlin:20201218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -401,9 +401,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:a5790d40-a666-4b0b-aaa7-249823199555
+UID:65dfd066-a057-4385-a451-22677a99b9ce
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201219T180000
 DTEND;TZID=Europe/Berlin:20201219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -420,9 +420,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:05cd4eef-967e-43f6-8dfe-21dca0fe8f4e
+UID:39c5f0bd-55dc-4fdf-8565-e1c718f42c8a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201220T180000
 DTEND;TZID=Europe/Berlin:20201220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -439,9 +439,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:98a98156-5ba7-41cf-87f3-b7d00d90e9ef
+UID:c28b780d-aa24-4430-9e90-43fb946d029b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201221T180000
 DTEND;TZID=Europe/Berlin:20201221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -458,9 +458,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:abb3cdf1-7c4a-413f-bcbb-4301d250cace
+UID:72d4ccf6-cee6-4177-9288-2367c25ae010
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201222T180000
 DTEND;TZID=Europe/Berlin:20201222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -477,9 +477,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:8ab304a3-be86-42cd-8aa6-09439287f64b
+UID:6b4aa25e-5b7a-43d1-83ef-b552e9e2717e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201223T180000
 DTEND;TZID=Europe/Berlin:20201223T183000
 SUMMARY:Lebendiger Adventskalender
@@ -496,9 +496,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-23
 END:VEVENT
 BEGIN:VEVENT
-UID:beebea22-cde5-444c-98ce-2345ac82b23d
+UID:2eac98cb-08dc-4ef4-b35a-e0585fe7a634
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20201224T180000
 DTEND;TZID=Europe/Berlin:20201224T183000
 SUMMARY:Lebendiger Adventskalender
@@ -515,9 +515,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2020-12-24
 END:VEVENT
 BEGIN:VEVENT
-UID:8b5facc9-aa4d-42da-b963-ee267b87a020
+UID:12da8b98-2b49-4113-b2db-8e2142270e8a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211201T183000
 DTEND;TZID=Europe/Berlin:20211201T190000
 SUMMARY:Lebendiger Adventskalender
@@ -534,9 +534,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:785ced30-f721-4a1a-ae81-4bc80b813dad
+UID:0daa7636-65c5-4cfe-9132-684f074ac16b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211202T180000
 DTEND;TZID=Europe/Berlin:20211202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -553,9 +553,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:b32beb32-aa75-4355-b15c-f5084ca234cd
+UID:f3645a07-f1b3-438a-9325-636492f92803
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211203T180000
 DTEND;TZID=Europe/Berlin:20211203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -572,9 +572,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:1a58851d-7e5c-46e5-b433-2341c6e9cba6
+UID:307e4bef-8ce2-4ba1-bd97-7b5cd51e022b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211204T180000
 DTEND;TZID=Europe/Berlin:20211204T183000
 SUMMARY:Lebendiger Adventskalender
@@ -591,9 +591,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:43514e87-323e-4999-8fcc-d82217f98fdd
+UID:0295dfd7-dd54-49fd-b9ae-7d3571eaca0b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211205T180000
 DTEND;TZID=Europe/Berlin:20211205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -610,9 +610,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:c04d4a5a-25be-4c0a-848c-2eaf7acf53da
+UID:e1357d31-88c8-4809-8ee3-4a29c9224e1a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211206T180000
 DTEND;TZID=Europe/Berlin:20211206T183000
 SUMMARY:Lebendiger Adventskalender
@@ -629,9 +629,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:22b4725a-971e-4efd-a6f6-86b50cc93fe9
+UID:5a7813dc-ea9b-4d2c-a16c-6fd8246d214a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211208T180000
 DTEND;TZID=Europe/Berlin:20211208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -648,9 +648,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:41e2da32-f88d-4966-a1dd-37682abe0291
+UID:0ee323c3-1cd8-4f0f-b48e-d409befd7489
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211209T180000
 DTEND;TZID=Europe/Berlin:20211209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -667,9 +667,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:2f34c483-f8d7-49c9-95d5-0e2ffa22f008
+UID:1611876d-e498-4f59-a8ca-b6d5aee292a1
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211211T180000
 DTEND;TZID=Europe/Berlin:20211211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -686,9 +686,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:1b749795-58e4-4682-86de-c6d4815e3ba2
+UID:70f2a361-4e06-4344-b559-da4cdf759052
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211212T180000
 DTEND;TZID=Europe/Berlin:20211212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -705,9 +705,9 @@ DESCRIPTION:Adventssingen\n\nGemeindemitglieder aus St. Maria Magdalena un
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:6ac23fa1-7d66-496c-b51e-e477157fdef4
+UID:f9401182-24ff-4f31-93a5-b66fceffc2ff
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211214T180000
 DTEND;TZID=Europe/Berlin:20211214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -724,9 +724,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:110ab0ed-82eb-4d97-a211-9eaa6b157079
+UID:323c490c-f060-4733-837b-b05ca7e0b584
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211215T180000
 DTEND;TZID=Europe/Berlin:20211215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -743,9 +743,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:ec9e4472-5d7c-4f61-823d-3273bd0fb354
+UID:975c7ef6-5f56-4907-9ba3-91acbd76148f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211216T180000
 DTEND;TZID=Europe/Berlin:20211216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -762,9 +762,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:6c84b870-337f-4f04-b87f-cfa610b2c43c
+UID:f3601970-4e3d-496f-9e77-6e677c34f3ac
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211217T180000
 DTEND;TZID=Europe/Berlin:20211217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -781,9 +781,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:2c62bbf6-0126-474d-86f7-ad2562e2818b
+UID:434345ad-f9f3-47d0-abb9-c88f0562b964
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211218T180000
 DTEND;TZID=Europe/Berlin:20211218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -800,9 +800,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:cdf726f9-afd6-419e-87fb-0491d86a3e19
+UID:5964a6dd-32a8-4e40-a12a-5133e5a0a239
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211219T180000
 DTEND;TZID=Europe/Berlin:20211219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -819,9 +819,9 @@ DESCRIPTION:Adventssingen\n\nGemeindemitglieder aus St. Maria Magdalena un
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:2391d355-988f-4f0d-8036-bd9c34899c7b
+UID:3fa230e4-456b-423f-8a2d-68d6f6dd7531
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211220T180000
 DTEND;TZID=Europe/Berlin:20211220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -838,9 +838,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:8748bd3d-3e57-4316-b0a8-330138426622
+UID:738b3162-30df-472f-be2d-29f9580fe499
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211221T180000
 DTEND;TZID=Europe/Berlin:20211221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -857,9 +857,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:72956138-a3fc-4713-8d96-f4b2572e891c
+UID:2fcc7aeb-b094-4bc1-856b-fd212e20b09c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211222T180000
 DTEND;TZID=Europe/Berlin:20211222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -876,9 +876,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:5d706e63-2f21-4852-92a9-78fca77d6496
+UID:eb089589-4e98-4adf-a55a-f27c76824929
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20211224T180000
 DTEND;TZID=Europe/Berlin:20211224T183000
 SUMMARY:Lebendiger Adventskalender
@@ -895,9 +895,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2021-12-24
 END:VEVENT
 BEGIN:VEVENT
-UID:2049e409-bc8e-44fc-a342-1e870824a114
+UID:3d86f7c8-2fda-488e-b8fd-e5a79ff21f73
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221201T180000
 DTEND;TZID=Europe/Berlin:20221201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -914,9 +914,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:e2000015-c680-4d56-9956-76833110a8a0
+UID:3f4bdeea-c7cc-49b7-adbc-b89c9a263ae1
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221202T180000
 DTEND;TZID=Europe/Berlin:20221202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -933,9 +933,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:27e3f7a1-da9d-46d2-9aa7-c314fd9e5ad8
+UID:f242662c-94fe-4515-85b5-316d0401a132
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221203T180000
 DTEND;TZID=Europe/Berlin:20221203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -952,9 +952,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:6fd27cb1-d7a1-4aba-a02c-0a5145b344b4
+UID:9e91cb98-b53d-44c6-a89f-aa38377431b4
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221204T180000
 DTEND;TZID=Europe/Berlin:20221204T183000
 SUMMARY:Lebendiger Adventskalender
@@ -971,9 +971,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:3a20a589-d0da-47a4-a54e-d9f5487bc9ef
+UID:2a701635-80b0-4775-87e7-5f1189ef4e8e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221207T180000
 DTEND;TZID=Europe/Berlin:20221207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -990,9 +990,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:91cf7c20-e0c0-4543-a3f2-81194a36037b
+UID:71823262-7761-4c3b-956a-869f29e37419
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221208T180000
 DTEND;TZID=Europe/Berlin:20221208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1009,9 +1009,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:7bc4f6f1-ae22-4488-b998-42748169e5d0
+UID:7fb3b4b9-92b7-41fd-b0ef-734cd31ac9ab
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221209T180000
 DTEND;TZID=Europe/Berlin:20221209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1028,9 +1028,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:929dfcff-014b-4bd8-96f1-1fd039eef8f7
+UID:cd9bb540-4ff3-4c35-8ea5-df216b4d14c7
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221211T180000
 DTEND;TZID=Europe/Berlin:20221211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1047,9 +1047,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:7a2d0d73-8d64-4d68-b2fa-2fdea13a0e31
+UID:42fe8d02-0f05-43a9-b4c9-5f80684335d1
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221212T180000
 DTEND;TZID=Europe/Berlin:20221212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1066,9 +1066,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:19e98fe9-28e4-4080-a5ee-3533cd85ef34
+UID:dc719544-5140-41d1-8109-647294eb1872
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221213T180000
 DTEND;TZID=Europe/Berlin:20221213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1085,9 +1085,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:6886059d-d941-4849-a8da-4c2b6f4d31bf
+UID:6395465c-08c7-4089-bf6e-a1867ce5d9c3
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221214T180000
 DTEND;TZID=Europe/Berlin:20221214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1104,9 +1104,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:725bdbfb-0b64-4f24-87ab-05530802e326
+UID:41deb93a-407c-4ae4-8b45-20f79d10765c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221215T180000
 DTEND;TZID=Europe/Berlin:20221215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1123,9 +1123,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:053787ea-9d85-47d8-911c-2020d53e930e
+UID:1bb1fe0d-8169-427f-8331-ccf2761a65ab
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221216T180000
 DTEND;TZID=Europe/Berlin:20221216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1142,9 +1142,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:593ca5a5-180d-4018-8bc4-dad2fb271fae
+UID:074cd223-b0f7-43fe-885e-c899d76e0941
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221217T180000
 DTEND;TZID=Europe/Berlin:20221217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1161,9 +1161,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:21d8b455-0c39-4e6d-9fae-3d31d9f32ebc
+UID:1a4e1c09-82df-4ddd-8016-eb5f6d7f93af
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221218T180000
 DTEND;TZID=Europe/Berlin:20221218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1180,9 +1180,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:cea58808-5236-4a04-90a4-195efda4d824
+UID:81f4ff5f-e36a-4230-8470-247f31f9d11d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221219T180000
 DTEND;TZID=Europe/Berlin:20221219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1199,9 +1199,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:31d3ccbc-6427-4339-a7f6-21743da2d921
+UID:1431f9a2-7606-4946-af7d-13461d39e0d3
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221220T180000
 DTEND;TZID=Europe/Berlin:20221220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1218,9 +1218,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:5f3338af-7c2a-4c84-88f1-5d9c7a3936b8
+UID:b12c1647-797c-4273-8d47-ea68d7ac1522
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221221T180000
 DTEND;TZID=Europe/Berlin:20221221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1237,9 +1237,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:ea054487-be5c-49ab-93e7-b68fec1eccb2
+UID:a9b6e4e4-08f4-4bc4-914d-8061e68a502f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221222T180000
 DTEND;TZID=Europe/Berlin:20221222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1256,9 +1256,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:27f1d4db-456b-456c-8f8a-db64d28b54c9
+UID:04b31458-ec8a-45a5-a06c-d91c83991a7b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20221223T180000
 DTEND;TZID=Europe/Berlin:20221223T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1275,9 +1275,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2022-12-23
 END:VEVENT
 BEGIN:VEVENT
-UID:17d112b1-01db-482f-a105-6972c8c91b3e
+UID:882e1b8a-532d-4c79-b80c-201310b05df9
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231201T180000
 DTEND;TZID=Europe/Berlin:20231201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1294,9 +1294,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:93dff1c4-60b5-411e-b6c1-59db344bc9d6
+UID:af6085f8-76f4-47f7-96a8-a58c1bb4c310
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231202T180000
 DTEND;TZID=Europe/Berlin:20231202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1313,9 +1313,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:dcf740ad-111a-4a94-b966-3e5d2c10370e
+UID:3fb47714-26c3-479d-8527-c9befcfca036
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231203T180000
 DTEND;TZID=Europe/Berlin:20231203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1332,9 +1332,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:663f96fb-775d-4bcf-abd9-e0d1d828e17d
+UID:ff8901f7-2ef5-4191-a482-38465d6ea08a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231204T180000
 DTEND;TZID=Europe/Berlin:20231204T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1351,9 +1351,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:4cec13b0-fb50-4449-bb40-79e3a1e0f9e2
+UID:1800775d-9e1a-40fd-9e2e-3777aa2dbfcb
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231205T180000
 DTEND;TZID=Europe/Berlin:20231205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1370,9 +1370,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:5dda4c87-ced6-4c47-9f6f-e233529953ab
+UID:672b9889-1438-40bd-b59b-b840d85314a7
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231206T203000
 DTEND;TZID=Europe/Berlin:20231206T210000
 SUMMARY:Lebendiger Adventskalender
@@ -1389,9 +1389,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:7db428e5-ff72-4812-8b8d-4b3fbf3270fc
+UID:f0cf019e-acb3-4a73-bbbf-52b551f75a6e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231207T180000
 DTEND;TZID=Europe/Berlin:20231207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1408,9 +1408,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:ed6dfaa8-db87-4951-a217-12aa1b49e95a
+UID:528cd9b8-7f6e-431a-9931-6f0c4e8c63f2
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231208T180000
 DTEND;TZID=Europe/Berlin:20231208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1427,9 +1427,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:0ad30f4e-3319-4c5c-9046-451e132626d0
+UID:b18fcb24-1585-4a4e-b903-49df10790e71
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231209T180000
 DTEND;TZID=Europe/Berlin:20231209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1446,9 +1446,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:ec5755fe-227e-456e-8290-fe7ae00c5aef
+UID:de1ad324-dd19-489a-be57-fb3b72f2f4ac
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231210T180000
 DTEND;TZID=Europe/Berlin:20231210T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1465,9 +1465,9 @@ DESCRIPTION:Es spielt das Ensemble VeedelBlech.\n\nGemeindemitglieder aus
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:163aaaa8-8895-4681-bc97-4b5c81e73071
+UID:1b3dd93a-2acd-4b8c-9853-6c30772a706a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231211T180000
 DTEND;TZID=Europe/Berlin:20231211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1484,9 +1484,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:0295274e-5f50-48a1-bab2-685862662a94
+UID:e094e097-99a7-4b41-991b-b778d85a4763
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231212T180000
 DTEND;TZID=Europe/Berlin:20231212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1503,9 +1503,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:88e37cb3-d3e5-4707-acd8-0f0da402eec3
+UID:9688db89-b0ef-4591-b909-594f2a1c66c3
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231213T180000
 DTEND;TZID=Europe/Berlin:20231213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1522,9 +1522,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:9ec25993-45fa-412a-b713-8a982fd44059
+UID:d1631385-7f09-4589-8c12-1dfbd4bb439f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231214T180000
 DTEND;TZID=Europe/Berlin:20231214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1541,9 +1541,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:0bfd1c58-7cc4-47d2-a792-4f1ddcd5e858
+UID:aee403dd-79c4-40b4-81c4-16fece2989ff
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231215T180000
 DTEND;TZID=Europe/Berlin:20231215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1560,9 +1560,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:222516fe-72a1-4bed-9e12-b3ae2f1c0d24
+UID:79f96833-bcda-4067-8716-5125d97fdca5
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231216T180000
 DTEND;TZID=Europe/Berlin:20231216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1579,9 +1579,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:198b2477-5158-4c3b-acc7-0f36b6b33c96
+UID:3128cdae-876a-46d5-a314-2f10d4a567f6
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231217T180000
 DTEND;TZID=Europe/Berlin:20231217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1598,9 +1598,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:b1adda2e-f083-445b-ad55-1620a863d1eb
+UID:eae5e77e-861d-482a-ad8a-e52405e9ce67
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231219T180000
 DTEND;TZID=Europe/Berlin:20231219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1617,9 +1617,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:72725cc3-22d3-4c91-89ba-060f50437bb4
+UID:0de1316e-5f90-48ce-957f-3b1a3ef3092c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231220T180000
 DTEND;TZID=Europe/Berlin:20231220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1636,9 +1636,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:5adbe595-112c-4b5c-a056-a8edeb4ba3f0
+UID:bd603c28-61dd-4be4-aff0-251b96afabda
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231221T180000
 DTEND;TZID=Europe/Berlin:20231221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1655,9 +1655,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:31b5ba64-cd76-4044-9408-c6e1a49abf12
+UID:50285cf3-f989-49c3-8dd8-4272d49fc775
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231222T180000
 DTEND;TZID=Europe/Berlin:20231222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1674,9 +1674,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:c432458f-2725-4507-8b25-daeae8f07356
+UID:366afe09-0c18-4e25-800d-6f7199d44692
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20231223T180000
 DTEND;TZID=Europe/Berlin:20231223T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1693,9 +1693,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2023-12-23
 END:VEVENT
 BEGIN:VEVENT
-UID:dd53f0e0-82ff-477b-8ca1-d5d3d1ff2a9e
+UID:6cc73e36-126d-4bfa-b744-f2c90097efa1
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241201T180000
 DTEND;TZID=Europe/Berlin:20241201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1712,9 +1712,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:fdc0beeb-72a5-4ddd-a05f-779feca3144c
+UID:51e98f69-f81b-4579-a104-ecb0d507ba6d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241202T180000
 DTEND;TZID=Europe/Berlin:20241202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1731,9 +1731,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:6ea5c34c-7818-4c7d-bb31-76e336cb074a
+UID:d9c13d5c-c5b9-4278-8dca-1064eb007a59
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241203T170000
 DTEND;TZID=Europe/Berlin:20241203T173000
 SUMMARY:Lebendiger Adventskalender
@@ -1750,9 +1750,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:e4014e83-94bf-4a4f-9fcd-26dd31de0441
+UID:2b024523-be40-4716-ae27-ae467952a932
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241204T180000
 DTEND;TZID=Europe/Berlin:20241204T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1769,9 +1769,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:72a77f74-1dff-4bf6-8021-1746a5337332
+UID:61647d7d-86a1-4e76-a3eb-79c7b631b090
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241205T180000
 DTEND;TZID=Europe/Berlin:20241205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1789,9 +1789,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:6fdaccba-4ac1-4843-912b-3a1773a150da
+UID:a6ab6c42-2cff-49a9-9c02-0e19e0d813e2
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241206T180000
 DTEND;TZID=Europe/Berlin:20241206T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1809,9 +1809,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:3ce25492-3df0-44f6-bb34-fea6ea2e9eab
+UID:8af5858f-ce04-46a9-a194-931f7e834fb0
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241207T180000
 DTEND;TZID=Europe/Berlin:20241207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1828,9 +1828,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:243c457a-f127-4cf9-b16a-5abc95082b50
+UID:0756cda9-0fe3-4c8a-8a2a-ca7fa86055fb
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241208T180000
 DTEND;TZID=Europe/Berlin:20241208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1847,9 +1847,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:e1157828-51a4-4f48-b756-2ba0747be330
+UID:f04edf0e-dbbb-4b6a-b593-57ec99949fa3
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241209T180000
 DTEND;TZID=Europe/Berlin:20241209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1866,9 +1866,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:8673234e-6ddc-4c05-a311-6e08a0f45299
+UID:f976e55e-f7a6-4a98-ae3b-06ad4b58ab00
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241210T180000
 DTEND;TZID=Europe/Berlin:20241210T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1885,9 +1885,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:27f402b8-e744-4eb2-ba6c-3610c3254764
+UID:70807817-709e-4943-bd17-41bdb1a7d841
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241211T180000
 DTEND;TZID=Europe/Berlin:20241211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1905,9 +1905,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:4caf84f8-8bfc-43d8-b4de-422af3656b8a
+UID:d0e8c53b-c12c-4a54-a8d3-80a5924ece02
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241212T180000
 DTEND;TZID=Europe/Berlin:20241212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1924,9 +1924,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:5efbc7ce-efdc-445f-9a0e-3d3f3a719a97
+UID:c9777884-9f88-4b2e-95e0-6f1f0810724e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241213T180000
 DTEND;TZID=Europe/Berlin:20241213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1943,9 +1943,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:42f835b0-d17f-4b96-b4f4-569a0aaa889a
+UID:d98027cd-a93a-4f97-b78f-c236e96c6172
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241214T180000
 DTEND;TZID=Europe/Berlin:20241214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1962,9 +1962,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:63e14fb1-d3c6-4cc0-b3b3-5b84a8cf1a1a
+UID:2b419870-fb0d-431a-b282-e808ce27d98b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241215T180000
 DTEND;TZID=Europe/Berlin:20241215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -1981,9 +1981,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:25dbc2e6-f967-4578-a83d-62dfe1ad16b2
+UID:7f903a99-7c84-44bc-a622-58c1aeb50abc
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241216T180000
 DTEND;TZID=Europe/Berlin:20241216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2000,9 +2000,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:e37c350c-f61d-441c-a3a3-04acd354d13c
+UID:66398572-94bc-46f2-bc6a-941522165c28
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241217T180000
 DTEND;TZID=Europe/Berlin:20241217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2019,9 +2019,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:ee334119-ec7f-4cb6-ae1d-3dbe48d322db
+UID:0c63b420-5443-4e27-ac9f-2307573d571e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241218T180000
 DTEND;TZID=Europe/Berlin:20241218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2038,9 +2038,9 @@ DESCRIPTION:Adventssingen\n\nGemeindemitglieder aus St. Maria Magdalena un
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:4229193c-01f7-416c-9ef3-1e2c54a617c7
+UID:4c6f46ee-5def-4555-a700-8286a18b6107
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241219T180000
 DTEND;TZID=Europe/Berlin:20241219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2057,9 +2057,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:8435b820-49bd-47b7-85ed-c9dcb464b2a5
+UID:f61649f2-ee36-43ee-8be0-9e58494eb32e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241220T180000
 DTEND;TZID=Europe/Berlin:20241220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2076,9 +2076,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:7b7fe95e-c50f-4879-a2fd-6196afc791f3
+UID:63925a0f-22f4-4407-b9bd-cd0b0778fb45
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241221T180000
 DTEND;TZID=Europe/Berlin:20241221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2095,9 +2095,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:ad1f119a-0325-455a-b0fe-2d6aa186dfb7
+UID:3703d205-5f85-46d5-9fd8-8de7f5c9d757
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241222T180000
 DTEND;TZID=Europe/Berlin:20241222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2114,9 +2114,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:3a5ad6d5-02f5-4712-aeca-62fd5e98cfd6
+UID:f873dccf-11a0-4ee0-a3c2-bad6b19c46e2
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241223T180000
 DTEND;TZID=Europe/Berlin:20241223T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2133,9 +2133,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-23
 END:VEVENT
 BEGIN:VEVENT
-UID:386e5b08-939e-4577-864f-813915bc757b
+UID:4337a86c-8670-4ffd-8984-70849eda0082
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20241224T180000
 DTEND;TZID=Europe/Berlin:20241224T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2149,9 +2149,9 @@ DESCRIPTION:Wir wünschen frohe Weihnachten und ein glückliches neues Jah
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2024-12-24
 END:VEVENT
 BEGIN:VEVENT
-UID:c3eda0e6-886c-450d-9311-9de83374a8bb
+UID:0c82980f-d152-4d7f-89f2-e4ccbc628015
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251201T180000
 DTEND;TZID=Europe/Berlin:20251201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2169,9 +2169,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:da1db2fc-a455-4393-a42e-3831d8e33349
+UID:56f94be7-a0bd-4f3e-bc26-c94d61a8b4c8
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251202T180000
 DTEND;TZID=Europe/Berlin:20251202T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2188,9 +2188,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:4bd1f5d8-95ff-4969-b3d3-8ec999e35572
+UID:1dcab94e-f7a0-4c49-9888-99c2a2f17a69
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251203T180000
 DTEND;TZID=Europe/Berlin:20251203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2207,9 +2207,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:b3fee484-2e52-4f94-82a9-739470adfffb
+UID:8eead073-3bde-4732-bdb1-4d16ae01efad
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251204T170000
 DTEND;TZID=Europe/Berlin:20251204T173000
 SUMMARY:Lebendiger Adventskalender
@@ -2226,9 +2226,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-04
 END:VEVENT
 BEGIN:VEVENT
-UID:06ea58e4-7bfa-4304-81fe-4eaa76e5f506
+UID:8a7ce19d-4632-4948-87a2-c8cdb1e6280c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251205T180000
 DTEND;TZID=Europe/Berlin:20251205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2245,9 +2245,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:7b336ad0-f91b-4e55-9680-a3d8fc9db82d
+UID:2fa0dd9d-f4ea-4f6a-9664-4dce94c9419c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251206T180000
 DTEND;TZID=Europe/Berlin:20251206T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2265,9 +2265,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:ce8700f2-09d2-4cc1-b5e6-347c2293d2ec
+UID:37fc8658-e920-4ccd-96fc-800eee7b997d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251207T180000
 DTEND;TZID=Europe/Berlin:20251207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2284,9 +2284,9 @@ DESCRIPTION:Singen mit Veedelblech\n\nGemeindemitglieder aus St. Maria Mag
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:2646d77a-8b7b-4dad-afe9-57710a227f70
+UID:d28329fe-39bb-4b50-994f-d589d27515c5
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251208T180000
 DTEND;TZID=Europe/Berlin:20251208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2303,9 +2303,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:3613590c-a774-4010-af9a-d7126a5d53c9
+UID:a52a97c0-4903-4e07-9297-d4825fe22922
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251209T180000
 DTEND;TZID=Europe/Berlin:20251209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2324,9 +2324,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:8fedc383-9d6d-4ae4-a70d-bb9a85d49cb1
+UID:43b783a3-15ab-4135-a4e6-a36a1268cea0
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251210T180000
 DTEND;TZID=Europe/Berlin:20251210T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2343,9 +2343,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:d9152d04-62be-48a5-beb0-acdf2fcf6690
+UID:f2fc487f-2ed0-4ae1-8b73-16c07abb687c
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251211T180000
 DTEND;TZID=Europe/Berlin:20251211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2362,9 +2362,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:8ecad8b2-53ae-45bc-8afd-3c16a6d4fc92
+UID:927b2ad7-61ae-4d0d-a87c-13277b4b875a
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251213T180000
 DTEND;TZID=Europe/Berlin:20251213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2381,9 +2381,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:b5109f18-aefa-4bc0-a204-163614132d26
+UID:82fcb4bb-4987-4197-bdbb-e4b756c7b93d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251214T180000
 DTEND;TZID=Europe/Berlin:20251214T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2400,9 +2400,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:db8a79ed-cf9e-4c27-a164-22488f94d2fd
+UID:88b8025a-a340-4e19-9c73-335b60dcd1fb
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251215T180000
 DTEND;TZID=Europe/Berlin:20251215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2419,9 +2419,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:534646e1-6836-4820-9b56-31585909d720
+UID:b1557a80-1687-4462-bd80-76471cef4e4b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251216T180000
 DTEND;TZID=Europe/Berlin:20251216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2438,9 +2438,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:660c5f60-0cf4-417c-8d15-ceb51e0dc21d
+UID:63c2b3a6-5120-459c-8d7f-c167ab4ea0f5
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251217T180000
 DTEND;TZID=Europe/Berlin:20251217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2457,9 +2457,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:7446bb22-db7f-478a-9788-053186cf232b
+UID:57b650b7-6888-4def-88c7-310f30713ed3
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251218T180000
 DTEND;TZID=Europe/Berlin:20251218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2476,9 +2476,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:d2721747-b4bc-490b-900e-b019de6ce1f8
+UID:1a6d1b9c-8af5-44fc-adad-4729f2a11b04
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251219T180000
 DTEND;TZID=Europe/Berlin:20251219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2495,9 +2495,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:619efb7b-52e2-462d-b7ca-56de0792f5c0
+UID:e3f1de3e-866a-44dc-8fdf-f6fce2b4653b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251220T180000
 DTEND;TZID=Europe/Berlin:20251220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2514,9 +2514,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:bc00f84b-14b5-4f09-85b1-2c3f07a1aa75
+UID:c70d94e1-1677-49f3-9469-216b014d4dfb
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20251222T180000
 DTEND;TZID=Europe/Berlin:20251222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2533,9 +2533,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2025-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:67acc7cb-2aa8-4f51-a472-ddea2275f753
+UID:113374c4-9d11-47fd-8cc8-9eac2ada0da4
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261201T180000
 DTEND;TZID=Europe/Berlin:20261201T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2553,9 +2553,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-01
 END:VEVENT
 BEGIN:VEVENT
-UID:8c871c82-86ce-473b-8130-8b121b6288cc
+UID:04feece1-063d-4f6b-9342-655d8476804f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261202T170000
 DTEND;TZID=Europe/Berlin:20261202T173000
 SUMMARY:Lebendiger Adventskalender
@@ -2572,9 +2572,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-02
 END:VEVENT
 BEGIN:VEVENT
-UID:3ce8945b-2211-454c-bd50-f53c6cb2a9ed
+UID:0e39e1e9-e84b-476f-8820-e60ff37b78f0
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261203T180000
 DTEND;TZID=Europe/Berlin:20261203T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2591,9 +2591,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-03
 END:VEVENT
 BEGIN:VEVENT
-UID:2fe94798-3ea5-45dd-8049-0acbbe277f85
+UID:a39a34a0-a1a7-4a76-8a3f-bcfcfa92c8a6
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261205T180000
 DTEND;TZID=Europe/Berlin:20261205T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2610,9 +2610,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-05
 END:VEVENT
 BEGIN:VEVENT
-UID:40cd2231-d380-479e-b501-058999eb139f
+UID:346730b8-ecac-41ad-9b80-d7f00250c067
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261206T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2629,9 +2629,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-06
 END:VEVENT
 BEGIN:VEVENT
-UID:58e810d9-9bcc-4d52-a757-996ef6b55104
+UID:db5a2f27-9272-4fd5-be1e-2775e1e91ffc
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261207T180000
 DTEND;TZID=Europe/Berlin:20261207T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2649,9 +2649,9 @@ DESCRIPTION:Die Geschichte von der Apfelsine nach Charles Dickens\n\nGemei
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-07
 END:VEVENT
 BEGIN:VEVENT
-UID:775f53b1-5720-45bc-a5a6-7419c25fb18a
+UID:0663f47b-37bc-415a-8803-8647a925fefa
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261208T180000
 DTEND;TZID=Europe/Berlin:20261208T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2668,9 +2668,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-08
 END:VEVENT
 BEGIN:VEVENT
-UID:4886ae82-e5ce-4444-ba33-3ae54b112ac9
+UID:9c287e85-7092-4c21-88b1-90f2d178e4fa
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261209T180000
 DTEND;TZID=Europe/Berlin:20261209T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2688,9 +2688,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-09
 END:VEVENT
 BEGIN:VEVENT
-UID:13ba27ec-3516-40f3-8283-d8e307a640a6
+UID:c47caac2-a3e4-41f9-8048-1fe33766c5c1
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261210T180000
 DTEND;TZID=Europe/Berlin:20261210T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2707,9 +2707,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-10
 END:VEVENT
 BEGIN:VEVENT
-UID:91b6940e-76cb-449d-b196-d356648e03d8
+UID:cd58048f-5726-4155-9824-92c5c8026b0f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261211T180000
 DTEND;TZID=Europe/Berlin:20261211T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2728,9 +2728,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-11
 END:VEVENT
 BEGIN:VEVENT
-UID:d11303d7-e5a8-4af9-9fab-3893c674aeba
+UID:1104a4f0-7de3-44b2-8029-2833674f1d0d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261212T180000
 DTEND;TZID=Europe/Berlin:20261212T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2747,9 +2747,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-12
 END:VEVENT
 BEGIN:VEVENT
-UID:c6bf3827-08c7-4ed5-8105-6bb952429205
+UID:e0407cc3-8182-4943-9301-af31e820d2f9
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261213T180000
 DTEND;TZID=Europe/Berlin:20261213T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2767,9 +2767,9 @@ DESCRIPTION:Wir singen Adventslieder mit VeedelBlech.\n\nGemeindemitgliede
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-13
 END:VEVENT
 BEGIN:VEVENT
-UID:2f35ed0e-e0fd-4015-b404-5acba8a0a741
+UID:c9a194b7-3385-460e-ac0e-f0e7ca29b86b
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261214T170000
 DTEND;TZID=Europe/Berlin:20261214T173000
 SUMMARY:Lebendiger Adventskalender
@@ -2787,9 +2787,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-14
 END:VEVENT
 BEGIN:VEVENT
-UID:b47a356b-8019-4c1a-91ad-285b412f9bfb
+UID:d10fceb1-7dfa-4f15-bb1a-a52ba58b243e
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261215T180000
 DTEND;TZID=Europe/Berlin:20261215T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2806,9 +2806,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-15
 END:VEVENT
 BEGIN:VEVENT
-UID:1e482470-7a78-4384-a0f0-33cb6f70b396
+UID:38a8bfe3-53aa-4110-8375-5b4f2eec4ed7
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261216T180000
 DTEND;TZID=Europe/Berlin:20261216T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2826,9 +2826,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-16
 END:VEVENT
 BEGIN:VEVENT
-UID:4ca35220-300b-4f34-b3c6-639327357ea7
+UID:a4f739db-987f-4248-971a-b7a364a3ab53
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261217T180000
 DTEND;TZID=Europe/Berlin:20261217T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2845,9 +2845,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-17
 END:VEVENT
 BEGIN:VEVENT
-UID:e2fc8442-6bd5-4277-996d-ff5e1aeee326
+UID:acc293bd-4414-49ad-bc54-20dc7894ad05
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2864,9 +2864,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-18
 END:VEVENT
 BEGIN:VEVENT
-UID:2e55bb9d-540a-412b-a465-5eafffc63056
+UID:0d226784-1024-461c-9109-4272a3ef0697
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261219T180000
 DTEND;TZID=Europe/Berlin:20261219T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2883,9 +2883,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-19
 END:VEVENT
 BEGIN:VEVENT
-UID:34692daa-95b4-4a21-b9b0-80053586a76b
+UID:def5c91f-b40d-4b4d-a385-8a736d3b068d
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2902,9 +2902,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-20
 END:VEVENT
 BEGIN:VEVENT
-UID:e1427bd1-d62a-4179-9fd0-6413c4c95cd1
+UID:c7a27eae-71d3-4c43-8610-59ac6bbb7d49
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261221T180000
 DTEND;TZID=Europe/Berlin:20261221T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2921,9 +2921,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-21
 END:VEVENT
 BEGIN:VEVENT
-UID:79a1f183-bc05-4a0a-a273-9d70c2393f13
+UID:1731c278-1b9c-4316-aaab-043feac45365
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261222T180000
 DTEND;TZID=Europe/Berlin:20261222T183000
 SUMMARY:Lebendiger Adventskalender
@@ -2940,9 +2940,9 @@ DESCRIPTION:Gemeindemitglieder aus St. Maria Magdalena und Trinitatis lade
 URL;VALUE=URI:https://adventskalender.puk-bonn.de/#/day/2026-12-22
 END:VEVENT
 BEGIN:VEVENT
-UID:07ecd005-4676-4658-b803-2694cbf0148e
+UID:19535dec-cc02-4f1e-810b-0d003c15116f
 SEQUENCE:0
-DTSTAMP:20261214T213934
+DTSTAMP:20261214T214729
 DTSTART;TZID=Europe/Berlin:20261223T180000
 DTEND;TZID=Europe/Berlin:20261223T183000
 SUMMARY:Lebendiger Adventskalender
