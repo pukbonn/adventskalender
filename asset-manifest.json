@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.8b3d384b.css",
-    "main.js": "/static/js/main.e7593b68.js",
+    "main.js": "/static/js/main.e8d31452.js",
     "static/media/IMG_0753_auto_x2_colored_toned.jpg": "/static/media/IMG_0753_auto_x2_colored_toned.0786682a96f7908e7316.jpg",
     "static/media/WhatsApp Video 2020-12-24 at 10.55.59.mp4": "/static/media/WhatsApp Video 2020-12-24 at 10.55.59.4f333fb784412e470442.mp4",
     "static/media/20231206-3.jpg": "/static/media/20231206-3.d962d6ffabdade925448.jpg",
@@ -384,10 +384,10 @@
     "static/media/21dezember2020.docx": "/static/media/21dezember2020.d8cf653561d31147127e.docx",
     "index.html": "/index.html",
     "main.8b3d384b.css.map": "/static/css/main.8b3d384b.css.map",
-    "main.e7593b68.js.map": "/static/js/main.e7593b68.js.map"
+    "main.e8d31452.js.map": "/static/js/main.e8d31452.js.map"
   },
   "entrypoints": [
     "static/css/main.8b3d384b.css",
-    "static/js/main.e7593b68.js"
+    "static/js/main.e8d31452.js"
   ]
 }
