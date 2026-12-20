@@ -1529,6 +1529,11 @@ days:
     address: Bücherei im Glockenturm der Michaelkirche, Rheinbacher Str. 4-18
     lat: 50.73112
     lng: 7.082811
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261211_01.jpg
+      - 20261211_02.jpg
+      - 20261211_03.jpg
   - date: 2026-12-12
     address: "Am Burggraben 36, Endenich"
     lat: 50.72413
@@ -1553,6 +1558,11 @@ days:
     address: Theodor-Litt-Straße 17, Endenich
     lat: 50.72492
     lng: 7.06580
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261215_01.jpg
+      - 20261215_02.jpg
+      - 20261215_03.jpg
   - date: 2026-12-16
     address: Zukunftsforum Endenich an der Endenicher Burg, Am Burggraben 18
     lat: 50.725248
@@ -1561,6 +1571,10 @@ days:
     address: Pfarrheim Sankt Maria Magdalena, Magdalenen Str. 25
     lat: 50.72594
     lng: 7.07553
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261217_01.jpg
+      - 20261217_02.jpg
   - date: 2026-12-18
     address: Messdiener, Magdalenen Str. 25
     lat: 50.72623
@@ -1573,6 +1587,10 @@ days:
     address: Enggasse 42, Lengsdorf
     lat: 50.71230
     lng: 7.06853
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261217_01.jpg
+      - 20261217_02.jpg
   - date: 2026-12-21
     address: Im Mühlenbach 2, Lengsdorf
     lat: 50.7140130
