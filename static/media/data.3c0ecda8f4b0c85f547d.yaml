@@ -1583,6 +1583,10 @@ days:
     address: Alfred-Bucherer-Straße 27
     lat: 50.7261054
     lng: 7.0769652
+    thumbnail: _thumb.jpg
+    photos:
+      - 20261219_01.jpg
+      - 20261219_02.jpg
   - date: 2026-12-20
     address: Enggasse 42, Lengsdorf
     lat: 50.71230
