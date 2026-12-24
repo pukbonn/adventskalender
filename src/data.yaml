@@ -1619,8 +1619,8 @@ days:
 
 #   - date: 2020-12-24 / date: 2020-12-24T17:00:00
 #     address: ''
-#     photos: []  (1200px groesste Seite) (Standard 1000px)
-#     thumbnail: ''  (400px groesste Seite)
+#     photos: []  (Dateinamen der Originale, Größe egal, auch HEIC vom iPhone)
+#     thumbnail: ''  (Dateiname von einem der Fotos, wird automatisch verkleinert)
 #     video: ''
 #     text: |-
 #       *hello*

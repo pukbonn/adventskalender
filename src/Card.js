@@ -1,39 +1,20 @@
-import { useEffect, useState } from 'react'
 import LazyLoad from 'react-lazyload'
 import { IconDuoTone } from './components/Icon'
+import { getThumbnailPath } from './lib/photoPaths'
 
 function Card({ data }) {
 	let {
-		date: dateString,
 		fullDate: dateFullString,
 		// time,
 		address,
 		video,
-		thumbnail,
 		photos,
 		text,
 		note,
 		not_assigned,
 	} = data
 
-	const [coverphotoPath, setCoverphotoPath] = useState('')
-
-	useEffect(() => {
-		async function loadImage() {
-			if (!!thumbnail && typeof thumbnail === 'string' && thumbnail !== '') {
-				const path = require(`./photos/${dateString}/${thumbnail}`)
-				setCoverphotoPath(path)
-			} else {
-				if (!!photos && Array.isArray(photos) && photos.length > 0 && photos[0] !== '') {
-					const path = require(`./photos/${dateString}/${photos[0]}`)
-					setCoverphotoPath(path)
-				} else {
-					setCoverphotoPath('')
-				}
-			}
-		}
-		loadImage()
-	}, [thumbnail, photos, dateString])
+	const coverphotoPath = getThumbnailPath(data)
 
 	const date = new Date(dateFullString)
 	const timeString = date.toLocaleString("de-DE", { hour: "2-digit", minute: '2-digit', timeZone: 'UTC' })
@@ -147,7 +128,7 @@ function Card({ data }) {
 
 			{
 				isOpen === true && not_assigned !== true ?
-					(coverphotoPath !== ''
+					(coverphotoPath
 						? (
 							<LazyLoad
 								offset={512}
