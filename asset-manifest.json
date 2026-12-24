@@ -1,20 +1,20 @@
 {
   "files": {
     "main.css": "/static/css/main.8b3d384b.css",
-    "main.js": "/static/js/main.b16173c3.js",
+    "main.js": "/static/js/main.f2666874.js",
     "static/media/material-symbols-rounded-latin-full-normal.woff2": "/static/media/material-symbols-rounded-latin-full-normal.643166c873907ec6b50c.woff2",
     "static/media/video-cover.jpeg": "/static/media/video-cover.6d6ce17fd3b8df5fac39.jpeg",
-    "static/media/data.yaml": "/static/media/data.1f55c0a1fa92af6716af.yaml",
+    "static/media/data.yaml": "/static/media/data.c6711e72aae284186580.yaml",
     "static/media/petrona-latin-wght-normal.woff2": "/static/media/petrona-latin-wght-normal.9ba9f8ccb9741a319626.woff2",
     "static/media/LAK-desaturated.svg": "/static/media/LAK-desaturated.ccaa2a817f174deacc57a32c5d86ebb6.svg",
     "static/media/Trini-Logo-Schriftszug-transparent.png": "/static/media/Trini-Logo-Schriftszug-transparent.1bf914756bacf5ae8821.png",
     "static/media/Logo_rechts_fh_mit-farbkorrektur-von-thomas.svg": "/static/media/Logo_rechts_fh_mit-farbkorrektur-von-thomas.87fad8bd3826257f63b4dec058b5fce8.svg",
     "index.html": "/index.html",
     "main.8b3d384b.css.map": "/static/css/main.8b3d384b.css.map",
-    "main.b16173c3.js.map": "/static/js/main.b16173c3.js.map"
+    "main.f2666874.js.map": "/static/js/main.f2666874.js.map"
   },
   "entrypoints": [
     "static/css/main.8b3d384b.css",
-    "static/js/main.b16173c3.js"
+    "static/js/main.f2666874.js"
   ]
 }

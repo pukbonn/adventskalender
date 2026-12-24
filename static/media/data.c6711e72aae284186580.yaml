@@ -1685,7 +1685,6 @@ days:
     not_assigned: true
     note: Noch frei!
   - date: 2027-12-21
-    note: Konfirmanden
     address: Trinitatis, Endenich
     lat: 50.7275636
     lng: 7.0758332
