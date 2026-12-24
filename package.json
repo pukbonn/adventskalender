@@ -28,9 +28,10 @@
     "timezones-ical-library": "^1.10.0"
   },
   "scripts": {
+    "prestart": "node generate_images.js",
     "start": "react-scripts start",
     "rebuild": "react-scripts build",
-    "prebuild": "node generate_ical_file.js",
+    "prebuild": "node generate_ical_file.js && node generate_images.js",
     "build": "react-scripts build",
     "serve-build": "serve -s build -l 4000",
     "test": "react-scripts test",
@@ -59,6 +60,8 @@
     "@babel/preset-env": "^7.25.4",
     "@babel/preset-react": "^7.24.7",
     "babel-loader": "^9.2.1",
+    "heic-decode": "^2.1.0",
+    "sharp": "^0.35.6",
     "typescript": "^4.9.5"
   },
   "volta": {

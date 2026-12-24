@@ -5,6 +5,10 @@ build
 public/calendar.ical
 public/calendar.ics
 
+# created by generate_images.js
+public/photos
+src/photos.generated.json
+
 package-lock.json
 yarn.lock
 

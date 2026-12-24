@@ -6,31 +6,12 @@ import ReactMarkdown from 'react-markdown'
 import { Link } from 'react-router-dom'
 import { Icon, IconDuoTone } from './components/Icon'
 import { NumbersDisplay } from './components/NumbersDisplay'
+import { getPhotoPaths } from './lib/photoPaths'
 import videoCover from './images/video-cover.jpeg'
 import './sheet.css'
 
 function Sheet({ days, dateString }) {
 	const [thisDaysData, setThisDaysData] = useState(null)
-	const [photoPath, setPhotoPaths] = useState([])
-
-	useEffect(() => {
-		async function loadPhotos() {
-			const photos = thisDaysData.photos
-			if (!!photos && photos.length > 0) {
-				const paths = []
-				for (let filename of photos) {
-					const path = require(`./photos/${dateString}/${filename}`)
-					paths.push(path)
-				}
-				setPhotoPaths(paths)
-			} else {
-				setPhotoPaths([])
-			}
-		}
-		if (!!thisDaysData && !!thisDaysData.photos) {
-			loadPhotos()
-		}
-	}, [thisDaysData, dateString])
 
 	useEffect(() => {
 		if (!!dateString) {
@@ -55,6 +36,7 @@ function Sheet({ days, dateString }) {
 	const isOpen = date < now
 
 	const year = date.getFullYear()
+	const photoPaths = getPhotoPaths(thisDaysData)
 
 	return (
 		<div className="sheet">
@@ -113,8 +95,8 @@ function Sheet({ days, dateString }) {
 
 				{
 					isOpen === true
-						&& photoPath.length > 0
-						? photoPath.map(path => (
+						&& photoPaths.length > 0
+						? photoPaths.map(path => (
 							<a className="photo" key={path} href={path} target="_blank" rel="noreferrer">
 								<img src={path} alt="Geschmücktes Fenster" />
 							</a>
