@@ -1612,6 +1612,92 @@ days:
     note: Noch frei!
 
 
+
+
+
+
+
+
+
+
+
+
+
+# Hier beginnt das Jahr 2027
+  - date: 2027-12-01
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-02
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-03
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-04
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-05
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-06
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-07
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-08
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-09
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-10
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-11
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-12
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-13
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-14
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-15
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-16
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-17
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-18
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-19
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-20
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-21
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-22
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-23
+    not_assigned: true
+    note: Noch frei!
+  - date: 2027-12-24
+    not_assigned: true
+    note: Noch frei!
+
+
 # Falls du überprüfen möchtest, ob etwas richtig eingegeben wurde, kannst den Inhalt dieser Datei in zB eins dieser Online-Tools reinkopiere:
 # https://yamlchecker.com/
 # https://platform.text.com/tools/yaml-validator
