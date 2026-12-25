@@ -1679,8 +1679,9 @@ days:
     not_assigned: true
     note: Noch frei!
   - date: 2027-12-19
-    not_assigned: true
-    note: Noch frei!
+    address: Alfred-Bucherer-Straße 27
+    lat: 50.7261054
+    lng: 7.0769652
   - date: 2027-12-20
     not_assigned: true
     note: Noch frei!
