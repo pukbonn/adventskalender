@@ -1604,14 +1604,14 @@ days:
     address: JAP Kinder- und Jugendzentrum, Am Propsthof 134
     lat: 50.7311525
     lng: 7.0645935
-    thumbnail: _thumb.jpg
+    thumbnail: _thumb.jpeg
     photos:
-      - 20261222_01.jpg
-      - 20261222_02.jpg
-      - 20261222_03.jpg
-      - 20261222_04.jpg
-      - 20261222_05.jpg
-      - 20261222_06.jpg
+      - 20261222_01.jpeg
+      - 20261222_02.jpeg
+      - 20261222_03.jpeg
+      - 20261222_04.jpeg
+      - 20261222_05.jpeg
+      - 20261222_06.jpeg
   - date: 2026-12-23
     address: Neuenahrerstraße 2
     lat: 50.7302818
@@ -1619,10 +1619,10 @@ days:
     thumbnail: _thumb.jpg
     photos:
       - 20261223_01.jpg
-      - 20261223_02.jpg
+      - 20261223_02.JPG
       - 20261223_03.jpg
       - 20261223_04.jpg
-    - date: 2026-12-24
+  - date: 2026-12-24
     not_assigned: true
     note: Noch frei!
 
